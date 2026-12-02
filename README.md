@@ -12,36 +12,40 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
 ## PROCEDURE
+1. First, study the given engineering drawing and identify all dimensions, radii, and hole positions.
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+2. Open AutoCAD and set the units to millimetres using the UNITS command.
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+3. Draw the outer profile of the component using the LINE, ARC, CIRCLE, and SPLINE commands according to the given dimensions.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+4. Draw the circular holes of diameters Ø20, Ø14, and Ø10 at their respective positions.
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+5. Construct the internal profile using the given radii R33, R16, R20, R10, R9.17, and R8.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+6. Use the TRIM, EXTEND, and FILLET commands to remove unwanted portions and complete the profile.
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+7. Give the component a thickness of 20 mm using the EXTRUDE command.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+8. Create the required holes and internal cutouts using the SUBTRACT command.
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+9. Prepare the front view, side view, top view, and isometric view according to the given drawing.
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
+10. Check all dimensions and ensure that the final model matches the given engineering drawing.
 
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
+11. Save the completed drawing.
 
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+
 
 
 ## SKETCHS
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+
+<img width="1498" height="1050" alt="Engineering Drawing Sheet with Title Block" src="https://github.com/user-attachments/assets/19ebbddd-eb10-48d4-aeb2-4c89f1dcc8ea" />
+
+
+
 
 
 ## RESULT
